@@ -1,0 +1,1 @@
+Es para crear qr a partir de cualquier texto. Ya sea una url o un mensaje cualquiera
